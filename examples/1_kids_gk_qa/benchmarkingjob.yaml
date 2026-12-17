@@ -1,0 +1,20 @@
+benchmarkingjob:
+  name: "benchmarkingjob"
+  workspace: "./workspace/kids_gk_qa"
+  testenv: "./examples/1_kids_gk_qa/testenv/testenv.yaml"
+  test_object:
+    type: "algorithms"
+    algorithms:
+      - name: "qwen35_kids_gk"
+        url: "./examples/1_kids_gk_qa/testalgorithms/ollama_qa/algorithm.yaml"
+  rank:
+    sort_by: [ { "accuracy": "descend" }, { "avg_latency_s": "ascend" } ]
+    visualization:
+      mode: "selected_only"
+      method: "print_table"
+    selected_dataitem:
+      paradigms: [ "all" ]
+      modules: [ "all" ]
+      hyperparameters: [ "all" ]
+      metrics: [ "accuracy", "avg_latency_s", "tokens_per_sec" ]
+    save_mode: "selected_and_all"

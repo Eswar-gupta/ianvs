@@ -1,0 +1,11 @@
+testenv:
+  dataset:
+    train_data: "./dataset/kids_gk_qa/train_data/data.jsonl"
+    test_data: "./dataset/kids_gk_qa/test_data/data.jsonl"
+  metrics:
+    - name: "accuracy"
+      url: "./examples/1_kids_gk_qa/testenv/accuracy.py"
+    - name: "avg_latency_s"
+      url: "./examples/1_kids_gk_qa/testenv/avg_latency_s.py"
+    - name: "tokens_per_sec"
+      url: "./examples/1_kids_gk_qa/testenv/tokens_per_sec.py"

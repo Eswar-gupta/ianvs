@@ -1,0 +1,17 @@
+algorithm:
+  paradigm_type: "singletasklearning"
+  modules:
+    - type: "basemodel"
+      name: "OllamaQA"
+      url: "./examples/1_kids_gk_qa/testalgorithms/ollama_qa/basemodel.py"
+      hyperparameters:
+        - model:
+            values:
+              - "qwen3.5:4b"
+              - "qwen3.5:9b"
+        - think:
+            values:
+              - false
+        - max_tokens:
+            values:
+              - 256
